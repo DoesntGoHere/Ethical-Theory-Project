@@ -1,16 +1,38 @@
-/* Base page styles for the whole app */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
 :root {
-  font-family: Georgia, 'Times New Roman', serif;
-  color: #1f2937;
-  background:
-    radial-gradient(circle at top, rgba(196, 181, 253, 0.2), transparent 35%),
-    linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+  font-family: 'Inter', system-ui, sans-serif;
   line-height: 1.5;
   font-weight: 400;
+  color: #213428;
+  background:
+    radial-gradient(circle at top left, rgba(130, 162, 133, 0.22), transparent 28%),
+    radial-gradient(circle at 85% 12%, rgba(79, 129, 122, 0.16), transparent 24%),
+    linear-gradient(180deg, #f6f0e4 0%, #edf3eb 48%, #e4ece5 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --forest-900: #203629;
+  --forest-800: #2f4a37;
+  --forest-700: #426048;
+  --sage-500: #97ab90;
+  --sage-300: #d7e2d4;
+  --cream-100: #fbf7ef;
+  --earth-800: #71563f;
+  --earth-700: #8e7057;
+  --teal-700: #356e66;
+  --ink-strong: #26372c;
+  --ink-soft: #526459;
 }
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -19,9 +41,27 @@ body {
   min-height: 100vh;
 }
 
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.18), transparent 34%),
+    radial-gradient(circle at center, rgba(255, 251, 243, 0.18), transparent 55%);
+}
+
 button,
 textarea {
   font: inherit;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin-top: 0;
 }
 
 #root {
